@@ -115,7 +115,7 @@ $ sudo apt install -y \
       libnvidia-container1=${NVIDIA_CONTAINER_TOOLKIT_VERSION}
 ```
 
-Docker イメージは、[PyTorch 2.9.1 + CUDA 13.0 のイメージ](https://hub.docker.com/layers/pytorch/pytorch/2.9.1-cuda13.0-cudnn9-devel/images/sha256-d8d98ebdc7006e495d263d8734eb7bb2d19803419d9315159fe15c62d5bad1bd)をベースに作成しています。 
+Docker イメージは、[DockerHub の PyTorch イメージ](https://hub.docker.com/r/pytorch/pytorch/tags)の中からお好みでベースを選んで Dockerfile.gpu を修正して使ってください。 
 
 ### GPU なしの場合
 GPU ありの環境でベースにしている PyTorch の公式イメージの環境に可能な限り近づけています。
